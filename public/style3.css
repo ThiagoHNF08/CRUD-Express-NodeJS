@@ -1,0 +1,88 @@
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap');
+body{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    background: linear-gradient(to left, oklch(43.8% 0.218 303.724), oklch(42.4% 0.199 265.638));
+}
+
+.container-formulario{
+    height: 30vh;
+    width: 30vw;
+    background-color: #fff;
+    border-radius: 10px;
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+    align-items: center;
+}
+.titulo-form{
+    color: oklch(51.1% 0.262 276.966);
+    margin-top: 0;
+    font-family: "Montserrat";
+}
+.formulario{
+    display: flex;
+    user-select: none;
+    padding: 2rem;
+    align-items: center;
+    gap: 0.5rem;
+    flex-direction: column;
+    padding: 0;
+}
+.container_inputs{
+    display: flex;
+    flex-direction: column;
+    user-select: none;
+    gap: 0.5rem;
+}
+.grupo_inputs{
+    gap: 1rem;
+    display: flex;
+    user-select: none;
+    flex-direction: column;
+}
+.inputs-container{
+    user-select: none;
+    display: flex;
+}
+.label_inputs{
+    color: oklch(51.1% 0.262 276.966);
+    font-family: sans-serif;
+}
+.inputs{
+    width: 15vw;
+    height: 4vh;
+    border: 1px solid oklch(51.1% 0.262 276.966);
+    display: flex;
+    user-select: none;
+    align-items: center;
+}
+.inputs i{
+    padding: 0.2rem;
+    color: oklch(51.1% 0.262 276.966);
+}
+.input{
+    background-color: transparent;
+    outline: none;
+    border: none;
+    width: 100%;
+    height: 100%;
+    padding: 0;
+}
+.botao{
+    user-select: none;
+    width: 100%;
+    height: 4vh;
+    border: none;
+    background-color: oklch(51.1% 0.262 276.966);
+    cursor: pointer;
+    color: #fff;
+    font-size: 1rem;
+    font-weight: 700;
+    font-family: "Montserrat";
+}

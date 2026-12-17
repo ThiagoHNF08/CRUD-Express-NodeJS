@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style3.css">
+    <title>Document</title>
+</head>
+<body>
+<div class="container-formulario">
+    <h1 class="titulo-form">Criação de Conta</h1>
+    <form action="/cadastro" method="post" class="formulario">
+        <div class="container_inputs">
+            <div class="grupo_inputs">
+                <div class="inputs-container">
+                    <div class="inputs">
+                        <i class="fa-regular fa-user"></i>
+                        <input class="input" type="text" name="usuario"  maxlength="35" required placeholder="Novo Usuário">
+                    </div>
+                </div>
+            </div>
+            <div class="grupo_inputs">
+                <div class="inputs-container">
+                    <div class="inputs">
+                        <i class="fa-solid fa-lock"></i>
+                        <input class="input" type="text" name="senha" maxlength="35" required placeholder="Nova Senha">
+                    </div>
+                </div>
+            </div>
+        </div>
+        <button type="submit" class="botao">Criar Conta</button>
+    </form>
+</div>
+<script src="https://kit.fontawesome.com/580d5399e4.js" crossorigin="anonymous"></script>
+
+</body>
+</html>
